@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI-Based Marketing Campaign Optimization & Prediction
 
 An AI and Machine Learning-based marketing campaign optimization system that analyzes digital advertising campaign data and builds predictive models for **ROI, Revenue, and Conversion prediction**.
@@ -223,3 +224,7 @@ Open your browser and navigate to: **http://127.0.0.1:5000**
 | POST | /api/optimize | Generates candidate variations, ranks, and returns AI recommendations |
 | POST | /api/what-if | Computes exact deltas between current and proposed campaigns |
 | POST | /api/compare | Compares multiple campaigns and highlights the winning option |
+=======
+# AI-Markwting-System
+An AI-powered Marketing Campaign Optimization System that predicts ROI, Revenue, Conversions, and Campaign Success using Machine Learning. Features include data analytics, predictive modeling, SHAP explainability, campaign optimization, interactive dashboards, and Flask APIs.
+>>>>>>> 8d6a70959be5041f9ed3b7e2ae19a4009dc71fbb
